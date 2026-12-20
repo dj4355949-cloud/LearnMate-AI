@@ -1,0 +1,6 @@
+{
+  "name": "LearnMate AI – Your Personal AI Learning Assistant",
+  "description": "An accessible, personalized AI educational dashboard supporting UN SDG 4 (Quality Education) with an AI Doubt Solver, Smart Notes Generator, AI Quiz Generator, and Personalized Study Planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
